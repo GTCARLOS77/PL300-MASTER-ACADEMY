@@ -1,0 +1,223 @@
+/* Responsive Design - Media queries y diseño adaptable */
+
+/* Mobile First - Pantallas grandes */
+
+/* Tablets - 768px y superior */
+@media (min-width: 768px) {
+    .grid-2 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .grid-3 {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    
+    .grid-4 {
+        grid-template-columns: repeat(4, 1fr);
+    }
+    
+    .container {
+        max-width: 900px;
+    }
+    
+    section {
+        padding: var(--spacing-2xl) 0;
+    }
+    
+    h1 {
+        font-size: var(--font-size-3xl);
+    }
+    
+    h2 {
+        font-size: var(--font-size-2xl);
+    }
+}
+
+/* Desktops - 1024px y superior */
+@media (min-width: 1024px) {
+    .grid-2 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .grid-3 {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    
+    .grid-4 {
+        grid-template-columns: repeat(4, 1fr);
+    }
+    
+    .container {
+        max-width: 1200px;
+    }
+    
+    section {
+        padding: var(--spacing-3xl) 0;
+    }
+}
+
+/* Pantallas grandes - 1280px y superior */
+@media (min-width: 1280px) {
+    .container {
+        max-width: 1280px;
+    }
+}
+
+/* Pantallas extra grandes - 1536px y superior */
+@media (min-width: 1536px) {
+    .container {
+        max-width: 1400px;
+    }
+}
+
+/* Móvil - Pantallas pequeñas (por defecto) */
+@media (max-width: 767px) {
+    /* Ocultar elementos en móvil */
+    .hidden-mobile {
+        display: none;
+    }
+    
+    /* Stack vertical */
+    .grid,
+    .grid-2,
+    .grid-3,
+    .grid-4 {
+        grid-template-columns: 1fr;
+    }
+    
+    .flex-column-mobile {
+        flex-direction: column;
+    }
+    
+    /* Reducir tamaño de texto */
+    h1 {
+        font-size: var(--font-size-2xl);
+    }
+    
+    h2 {
+        font-size: var(--font-size-xl);
+    }
+    
+    h3 {
+        font-size: var(--font-size-lg);
+    }
+    
+    /* Reducir espaciado */
+    section {
+        padding: var(--spacing-lg) 0;
+    }
+    
+    .container {
+        max-width: 100%;
+        padding: 0 var(--spacing-base);
+    }
+    
+    /* Botones responsive */
+    .btn {
+        width: 100%;
+    }
+    
+    /* Tabla responsive */
+    .table {
+        font-size: var(--font-size-sm);
+    }
+    
+    .table th,
+    .table td {
+        padding: var(--spacing-sm);
+    }
+    
+    /* Navegación responsive */
+    nav {
+        flex-direction: column;
+        gap: var(--spacing-base);
+    }
+    
+    nav ul {
+        flex-direction: column;
+        width: 100%;
+        gap: var(--spacing-sm);
+    }
+    
+    nav a {
+        display: block;
+        padding: var(--spacing-sm);
+    }
+    
+    /* Modal responsive */
+    .modal-content {
+        width: 95%;
+        max-height: 95vh;
+    }
+}
+
+/* Tablets - 768px a 1023px */
+@media (min-width: 768px) and (max-width: 1023px) {
+    .grid-4 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .hidden-tablet {
+        display: none;
+    }
+}
+
+/* Print */
+@media print {
+    * {
+        background: transparent;
+        color: #000;
+        box-shadow: none;
+        text-shadow: none;
+    }
+    
+    a,
+    a:visited {
+        text-decoration: underline;
+    }
+    
+    img {
+        max-width: 100%;
+    }
+    
+    @page {
+        margin: 0.5cm;
+    }
+    
+    .no-print {
+        display: none;
+    }
+}
+
+/* Pantallas de bajo contraste */
+@media (prefers-contrast: more) {
+    --color-primary: #003d99;
+    --color-primary-light: #cce5ff;
+    --color-primary-dark: #000f33;
+}
+
+/* Modo oscuro (si el navegador/SO lo soporta) */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --color-white: #1a1a1a;
+        --color-dark: #ffffff;
+        --color-gray-dark: #e6e6e6;
+        --color-gray: #b3b3b3;
+        --color-gray-light: #404040;
+        --color-gray-lighter: #2d2d2d;
+    }
+    
+    body {
+        background-color: #1a1a1a;
+        color: #e6e6e6;
+    }
+}
+
+/* Movimiento reducido */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
