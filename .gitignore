@@ -1,0 +1,29 @@
+# Mac
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# VSCode
+.vscode/
+
+# Node
+node_modules/
+
+# Logs
+*.log
+
+# Environment
+.env
+
+# Power BI
+*.tmp
+
+# Python
+__pycache__/
+
+# Cache
+.cache/
+
+# OS
+desktop.ini
