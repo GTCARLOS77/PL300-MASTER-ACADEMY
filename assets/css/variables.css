@@ -1,79 +1,53 @@
-/* ==========================================
-   DESIGN TOKENS
-========================================== */
-
 :root{
 
-    /* BRAND */
+    /* ========= BRAND ========= */
 
     --primary:#0F6CBD;
-    --primary-dark:#094A82;
+    --primary-dark:#0A4E8A;
+    --secondary:#14B8A6;
 
-    --secondary:#2D8CFF;
+    /* ========= STATUS ========= */
 
-    --success:#16A34A;
-
+    --success:#22C55E;
     --warning:#F59E0B;
+    --danger:#EF4444;
+    --info:#3B82F6;
 
-    --danger:#DC2626;
+    /* ========= BACKGROUNDS ========= */
 
-    --info:#06B6D4;
-
-    /* SURFACE */
-
-    --background:#F5F7FA;
-
+    --bg:#F5F7FB;
     --surface:#FFFFFF;
+    --surface-dark:#111827;
 
-    --surface-dark:#1F2937;
-
-    /* TEXT */
+    /* ========= TEXT ========= */
 
     --text:#111827;
-
     --text-light:#6B7280;
+    --text-white:#FFFFFF;
 
-    /* BORDER */
+    /* ========= BORDER ========= */
 
     --border:#E5E7EB;
 
-    /* SHADOW */
+    /* ========= SHADOW ========= */
 
-    --shadow-sm:0 2px 8px rgba(0,0,0,.08);
+    --shadow-sm:0 2px 6px rgba(0,0,0,.05);
 
-    --shadow-md:0 8px 25px rgba(0,0,0,.12);
+    --shadow:
 
-    --shadow-lg:0 20px 40px rgba(0,0,0,.15);
+    0 10px 30px rgba(15,23,42,.08);
 
-    /* BORDER RADIUS */
+    /* ========= RADIUS ========= */
 
     --radius-sm:8px;
-
-    --radius-md:16px;
-
+    --radius:16px;
     --radius-lg:24px;
 
-    /* SPACING */
+    /* ========= TRANSITIONS ========= */
 
-    --space-1:4px;
+    --transition:.25s ease;
 
-    --space-2:8px;
-
-    --space-3:12px;
-
-    --space-4:16px;
-
-    --space-5:24px;
-
-    --space-6:32px;
-
-    --space-7:48px;
-
-    --space-8:64px;
-
-    --space-9:96px;
-
-    /* CONTAINER */
+    /* ========= CONTAINER ========= */
 
     --container:1280px;
 

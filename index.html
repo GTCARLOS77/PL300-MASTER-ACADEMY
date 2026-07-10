@@ -3,91 +3,497 @@
 
 <head>
 
-<meta charset="UTF-8">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<meta name="viewport"
-content="width=device-width, initial-scale=1.0">
+    <title>PL300 Master Academy</title>
 
-<title>PL300 Master Academy</title>
-
-<link rel="stylesheet" href="assets/css/reset.css">
-<link rel="stylesheet" href="assets/css/variables.css">
-<link rel="stylesheet" href="assets/css/typography.css">
-<link rel="stylesheet" href="assets/css/layout.css">
-<link rel="stylesheet" href="assets/css/components.css">
-<link rel="stylesheet" href="assets/css/utilities.css">
-<link rel="stylesheet" href="assets/css/responsive.css">
+    <link rel="stylesheet" href="assets/css/reset.css">
+    <link rel="stylesheet" href="assets/css/variables.css">
+    <link rel="stylesheet" href="assets/css/global.css">
+    <link rel="stylesheet" href="assets/css/typography.css">
+    <link rel="stylesheet" href="assets/css/layout.css">
+    <link rel="stylesheet" href="assets/css/components.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
 
 </head>
 
 <body>
 
-<nav class="navbar">
+<header class="navbar">
 
-<div class="container">
+    <div class="container nav-content">
 
-<div class="logo">
+        <div class="logo">
 
-PL300 Master Academy
+            <span class="logo-icon">📊</span>
 
-</div>
+            <span>PL300 Master Academy</span>
 
-<div class="menu">
+        </div>
 
-<a href="#">Inicio</a>
+        <nav>
 
-<a href="#">Roadmap</a>
+            <a href="#">Inicio</a>
+            <a href="#">Roadmap</a>
+            <a href="#">Módulos</a>
+            <a href="#">Portfolio</a>
 
-<a href="#">Módulos</a>
+        </nav>
 
-<a href="#">Proyectos</a>
+        <a href="academy/dashboard/" class="btn btn-primary">
 
-<a href="#">PL300</a>
+            Entrar
 
-</div>
+        </a>
 
-</div>
+    </div>
 
-</nav>
+</header>
 
 <section class="hero">
 
-<div class="container">
+<div class="container hero-grid">
+
+<div>
+
+<span class="badge">
+
+PL300 MASTER EDITION
+
+</span>
 
 <h1>
 
-Conviértete en Microsoft Certified Data Analyst
+Conviértete en un Microsoft Certified Data Analyst
 
 </h1>
 
 <p>
 
-Una Academia profesional para dominar Power BI, aprobar la certificación PL-300 y construir un portafolio de consultoría con proyectos empresariales reales.
+Aprende Power BI, DAX, Power Query, SQL, GitHub Copilot
+y resolución de problemas empresariales con una metodología
+basada en proyectos reales.
 
 </p>
 
 <div class="hero-buttons">
 
-<a href="#" class="btn btn-primary">
+<a href="academy/dashboard/" class="btn btn-primary">
 
-Comenzar
+Comenzar ahora
 
 </a>
 
-<a href="#" class="btn btn-secondary">
+<a href="academy/roadmap/" class="btn btn-secondary">
 
 Ver Roadmap
 
 </a>
 
 </div>
+
+</div>
+
+<div class="hero-image">
+
+<img
+src="assets/images/hero-dashboard.png"
+alt="Dashboard">
+
+</div>
+
+</div>
+
+</section>
+
 <section class="section">
 
 <div class="container">
 
+<h2 class="section-title">
+
+¿Qué conseguirás con este Bootcamp?
+
+</h2>
+
+<p class="section-description">
+
+Este programa está diseñado para prepararte
+como Data Analyst profesional y ayudarte
+a superar la certificación Microsoft PL-300.
+
+</p>
+
 <div class="grid grid-4">
 
-<div class="card text-center">
+<div class="card feature-card">
+
+<div class="feature-icon">🎓</div>
+
+<h3>Certificación PL-300</h3>
+
+<p>
+
+Teoría, práctica y simulacros alineados con el examen oficial.
+
+</p>
+
+</div>
+
+<div class="card feature-card">
+
+<div class="feature-icon">💼</div>
+
+<h3>Portfolio Profesional</h3>
+
+<p>
+
+Construirás dashboards de nivel consultoría para entrevistas.
+
+</p>
+
+</div>
+
+<div class="card feature-card">
+
+<div class="feature-icon">🏢</div>
+
+<h3>20 Empresas</h3>
+
+<p>
+
+Resolverás problemas reales de diferentes sectores empresariales.
+
+</p>
+
+</div>
+
+<div class="card feature-card">
+
+<div class="feature-icon">🤖</div>
+
+<h3>GitHub Copilot</h3>
+
+<p>
+
+Aprenderás a trabajar con IA aplicada a Power BI y análisis de datos.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="section learning-path">
+
+<div class="container">
+
+<h2 class="section-title">
+
+Tu camino hacia la certificación
+
+</h2>
+
+<p class="section-description">
+
+El Bootcamp está diseñado para que avances exactamente en el orden recomendado para dominar Power BI y aprobar la PL-300.
+
+</p>
+
+<div class="roadmap-grid">
+
+<div class="roadmap-card">
+<span class="step-number">01</span>
+<h3>Fundamentos BI</h3>
+<p>Qué es Business Intelligence, rol del Data Analyst y arquitectura Microsoft.</p>
+</div>
+
+<div class="roadmap-card">
+<span class="step-number">02</span>
+<h3>Power BI Desktop</h3>
+<p>Interfaz, conexión a datos y creación de informes.</p>
+</div>
+
+<div class="roadmap-card">
+<span class="step-number">03</span>
+<h3>Power Query</h3>
+<p>Limpieza, transformación y preparación profesional de datos.</p>
+</div>
+
+<div class="roadmap-card">
+<span class="step-number">04</span>
+<h3>Modelado</h3>
+<p>Relaciones, esquema estrella y optimización.</p>
+</div>
+
+<div class="roadmap-card">
+<span class="step-number">05</span>
+<h3>DAX</h3>
+<p>Medidas, contexto de filtro y cálculos avanzados.</p>
+</div>
+
+<div class="roadmap-card">
+<span class="step-number">06</span>
+<h3>Visualización</h3>
+<p>Dashboards profesionales y storytelling.</p>
+</div>
+
+<div class="roadmap-card">
+<span class="step-number">07</span>
+<h3>Power BI Service</h3>
+<p>Publicación, Workspaces, Apps y Refresh.</p>
+</div>
+
+<div class="roadmap-card">
+<span class="step-number">08</span>
+<h3>Business Cases</h3>
+<p>Resolución de problemas empresariales reales.</p>
+</div>
+
+<div class="roadmap-card">
+<span class="step-number">09</span>
+<h3>Portfolio</h3>
+<p>Dashboards listos para entrevistas laborales.</p>
+</div>
+
+<div class="roadmap-card final-card">
+🏆
+<h3>Microsoft PL-300</h3>
+<p>Preparado para superar la certificación.</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="section business-section">
+
+<div class="container">
+
+<h2 class="section-title">
+
+Business Cases Reales
+
+</h2>
+
+<p class="section-description">
+
+Trabajarás como un Data Analyst resolviendo problemas empresariales reales. Cada proyecto está diseñado para desarrollar competencias prácticas y preparar tu portfolio profesional.
+
+</p>
+
+<div class="business-grid">
+
+<div class="business-card">
+
+<div class="business-icon">🛒</div>
+
+<h3>Retail Analytics</h3>
+
+<p>
+
+El Director Comercial detecta una caída del 18% en ventas.
+
+Tu misión será descubrir la causa y presentar recomendaciones ejecutivas.
+
+</p>
+
+<span class="difficulty intermediate">
+
+Intermedio
+
+</span>
+
+</div>
+
+<div class="business-card">
+
+<div class="business-icon">👥</div>
+
+<h3>Recursos Humanos</h3>
+
+<p>
+
+Analizarás la rotación de empleados, absentismo y desempeño para ayudar al departamento de RRHH.
+
+</p>
+
+<span class="difficulty beginner">
+
+Principiante
+
+</span>
+
+</div>
+
+<div class="business-card">
+
+<div class="business-icon">💰</div>
+
+<h3>Finanzas</h3>
+
+<p>
+
+Construirás dashboards financieros para controlar ingresos, gastos, EBITDA y rentabilidad.
+
+</p>
+
+<span class="difficulty advanced">
+
+Avanzado
+
+</span>
+
+</div>
+
+<div class="business-card">
+
+<div class="business-icon">🛡️</div>
+
+<h3>Seguros</h3>
+
+<p>
+
+Detectarás patrones de fraude analizando reclamaciones, clientes y pólizas.
+
+</p>
+
+<span class="difficulty expert">
+
+Experto
+
+</span>
+
+</div>
+
+<div class="business-card">
+
+<div class="business-icon">📈</div>
+
+<h3>Marketing</h3>
+
+<p>
+
+Optimizarás campañas digitales mediante KPIs, embudos de conversión y ROI.
+
+</p>
+
+<span class="difficulty intermediate">
+
+Intermedio
+
+</span>
+
+</div>
+
+<div class="business-card">
+
+<div class="business-icon">🚚</div>
+
+<h3>Logística</h3>
+
+<p>
+
+Analizarás entregas, inventarios y costes logísticos para mejorar la eficiencia.
+
+</p>
+
+<span class="difficulty advanced">
+
+Avanzado
+
+</span>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+<section class="section technologies">
+
+    <div class="container">
+
+        <h2 class="section-title">
+
+            Tecnologías que dominarás
+
+        </h2>
+
+        <p class="section-description">
+
+            Durante el Bootcamp trabajarás con las herramientas que utilizan las empresas y consultoras para desarrollar soluciones de Business Intelligence.
+
+        </p>
+
+        <div class="tech-grid">
+
+            <div class="tech-card">
+                <span>📊</span>
+                <h3>Power BI</h3>
+            </div>
+
+            <div class="tech-card">
+                <span>⚡</span>
+                <h3>Power Query</h3>
+            </div>
+
+            <div class="tech-card">
+                <span>🧮</span>
+                <h3>DAX</h3>
+            </div>
+
+            <div class="tech-card">
+                <span>🗄️</span>
+                <h3>SQL</h3>
+            </div>
+
+            <div class="tech-card">
+                <span>📈</span>
+                <h3>Excel</h3>
+            </div>
+
+            <div class="tech-card">
+                <span>🤖</span>
+                <h3>GitHub Copilot</h3>
+            </div>
+
+            <div class="tech-card">
+                <span>☁️</span>
+                <h3>Microsoft Fabric</h3>
+            </div>
+
+            <div class="tech-card">
+                <span>📂</span>
+                <h3>Git & GitHub</h3>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<section class="section academy-stats">
+
+<div class="container">
+
+<h2 class="section-title text-center">
+
+Todo lo que construirás durante el Bootcamp
+
+</h2>
+
+<div class="stats-grid">
+
+<div class="stat-card">
 
 <h2>20</h2>
 
@@ -95,7 +501,7 @@ Ver Roadmap
 
 </div>
 
-<div class="card text-center">
+<div class="stat-card">
 
 <h2>20</h2>
 
@@ -103,7 +509,7 @@ Ver Roadmap
 
 </div>
 
-<div class="card text-center">
+<div class="stat-card">
 
 <h2>100+</h2>
 
@@ -111,11 +517,27 @@ Ver Roadmap
 
 </div>
 
-<div class="card text-center">
+<div class="stat-card">
 
 <h2>1500+</h2>
 
-<p>Preguntas PL300</p>
+<p>Preguntas PL-300</p>
+
+</div>
+
+<div class="stat-card">
+
+<h2>20</h2>
+
+<p>Dashboards Premium</p>
+
+</div>
+
+<div class="stat-card">
+
+<h2>1</h2>
+
+<p>Objetivo: Certificación</p>
 
 </div>
 
@@ -125,9 +547,94 @@ Ver Roadmap
 
 </section>
 
-</div>
+<footer class="footer">
 
-</section>
+    <div class="container">
+
+        <div class="footer-grid">
+
+            <div>
+
+                <h3>PL300 MASTER ACADEMY</h3>
+
+                <p>
+                    La Academia profesional para convertirte en Microsoft Certified Data Analyst,
+                    desarrollar un portfolio empresarial y dominar Power BI.
+                </p>
+
+            </div>
+
+            <div>
+
+                <h4>Academia</h4>
+
+                <ul>
+
+                    <li><a href="#">Roadmap</a></li>
+
+                    <li><a href="#">Módulos</a></li>
+
+                    <li><a href="#">Business Cases</a></li>
+
+                    <li><a href="#">Dashboard</a></li>
+
+                </ul>
+
+            </div>
+
+            <div>
+
+                <h4>Recursos</h4>
+
+                <ul>
+
+                    <li><a href="#">Handbook</a></li>
+
+                    <li><a href="#">Datasets</a></li>
+
+                    <li><a href="#">Portfolio</a></li>
+
+                    <li><a href="#">PL-300 Exam</a></li>
+
+                </ul>
+
+            </div>
+
+            <div>
+
+                <h4>Tecnologías</h4>
+
+                <ul>
+
+                    <li>Power BI</li>
+
+                    <li>Power Query</li>
+
+                    <li>DAX</li>
+
+                    <li>SQL</li>
+
+                    <li>GitHub Copilot</li>
+
+                    <li>Microsoft Fabric</li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            © 2026 PL300 MASTER ACADEMY · Todos los derechos reservados.
+
+        </div>
+
+    </div>
+
+</footer>
+
+<script src="assets/js/main.js"></script>
 
 </body>
 
