@@ -1,0 +1,9 @@
+/* Light theme overrides */
+:root {
+  --background: #F5F7FA;
+  --surface: #FFFFFF;
+  --surface-dark: #1F2937;
+  --text: #111827;
+  --text-light: #6B7280;
+  --border: #E5E7EB;
+}

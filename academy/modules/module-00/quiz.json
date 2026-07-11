@@ -1,0 +1,24 @@
+[
+  {
+    "question": "¿Cuál es el objetivo principal de Power BI?",
+    "options": [
+      "Editar documentos",
+      "Analizar y visualizar datos",
+      "Crear máquinas virtuales",
+      "Administrar usuarios"
+    ],
+    "answer": 1,
+    "explanation": "Power BI es una plataforma de Business Intelligence para analizar y visualizar datos."
+  },
+  {
+    "question": "¿Qué departamento será el protagonista de esta academia?",
+    "options": [
+      "Marketing",
+      "Recursos Humanos",
+      "Business Intelligence",
+      "Compras"
+    ],
+    "answer": 2,
+    "explanation": "Trabajaremos como parte del equipo de Business Intelligence de Insight Holding."
+  }
+]
